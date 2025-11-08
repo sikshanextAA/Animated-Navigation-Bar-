@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated Navigation Bar</title>
+    
+    <!-- Link to your CSS stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#" class="logo">BrandName</a>
+            
+            <ul class="nav-links">
+                <!-- The active class sets the initial position of the indicator -->
+                <li class="active"><a href="#">Home</a></li>
+                <li><a href="#">About</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">Contact</a></li>
+                
+                <!-- The animated indicator element -->
+                <div class="indicator"></div>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Dummy content to enable scrolling and see the fixed navbar in action -->
+    <header class="hero-section">
+        <h1>Animated Navigation Bar</h1>
+        <p>Scroll down to see the navigation bar stick to the top.</p>
+    </header>
+    <main class="dummy-content">
+        <h2>Page Content</h2>
+        <p>This is placeholder content to demonstrate the fixed position of the navigation bar. As you scroll, the navigation bar will remain visible at the top of the viewport, providing easy access to all the links.</p>
+        <p>The key animation is the sliding indicator. When you hover over a menu item, the blue underline smoothly travels to its new position. This is achieved entirely with CSS using positioning and transitions, without any JavaScript.</p>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer nec odio. Praesent libero. Sed cursus ante dapibus diam. Sed nisi. Nulla quis sem at nibh elementum imperdiet. Duis sagittis ipsum. Praesent mauris. Fusce nec tellus sed augue semper porta. Mauris massa. Vestibulum lacinia arcu eget nulla. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Curabitur sodales ligula in libero. Sed dignissim lacinia nunc.</p>
+        <p>Curabitur tortor. Pellentesque nibh. Aenean quam. In scelerisque sem at dolor. Maecenas mattis. Sed convallis tristique sem. Proin ut ligula vel nunc egestas porttitor. Morbi lectus risus, iaculis vel, suscipit quis, luctus non, massa. Fusce ac turpis quis ligula lacinia aliquet. Mauris ipsum. Nulla metus metus, ullamcorper vel, tincidunt sed, euismod in, nibh. Quisque volutpat condimentum velit. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos.</p>
+    </main>
+
+</body>
+</html>

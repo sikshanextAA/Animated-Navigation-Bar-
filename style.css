@@ -1,0 +1,156 @@
+/* --- Google Fonts: Poppins --- */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* --- CSS Reset & Global Styles --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #f4f7fc;
+    color: #333;
+    /* Add padding to the top to prevent content from hiding behind the fixed navbar */
+    padding-top: 80px; 
+}
+
+/* --- Main Navigation Bar --- */
+.navbar {
+    position: fixed; /* Sticks the navbar to the top */
+    top: 0;
+    left: 0;
+    width: 100%;
+    background-color: #ffffff;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    z-index: 1000;
+    padding: 0 5%;
+}
+
+.nav-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    height: 80px;
+    margin: 0 auto;
+}
+
+/* --- Logo Styling --- */
+.logo {
+    font-size: 24px;
+    font-weight: 700;
+    color: #333;
+    text-decoration: none;
+}
+
+/* --- Navigation Links List --- */
+.nav-links {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    /* This is crucial for positioning the animated indicator */
+    position: relative; 
+}
+
+.nav-links li {
+    margin: 0 15px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #555;
+    font-size: 16px;
+    font-weight: 500;
+    padding: 10px 5px;
+    position: relative;
+    z-index: 1; /* Ensures text is above the indicator */
+    transition: color 0.3s ease;
+}
+
+.nav-links a:hover,
+.nav-links li.active a {
+    color: #007bff;
+}
+
+/* --- The Animated Indicator --- */
+.indicator {
+    position: absolute;
+    bottom: 0;
+    height: 4px;
+    background-color: #007bff;
+    border-radius: 5px;
+    /* The magic transition for the sliding effect */
+    transition: all 0.4s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+}
+
+/* --- Indicator Positioning Logic --- */
+/*
+  This is the core of the animation. We manually define the position and width
+  of the indicator for each navigation link based on its order (nth-child).
+*/
+
+/* Initial position based on the .active class on the first item */
+.nav-links li.active ~ .indicator {
+    left: 20px;
+    width: 45px;
+}
+
+/* Position when hovering over the FIRST link */
+.nav-links li:nth-child(1):hover ~ .indicator {
+    left: 20px;
+    width: 45px;
+}
+
+/* Position when hovering over the SECOND link */
+.nav-links li:nth-child(2):hover ~ .indicator {
+    left: 110px;
+    width: 48px;
+}
+
+/* Position when hovering over the THIRD link */
+.nav-links li:nth-child(3):hover ~ .indicator {
+    left: 200px;
+    width: 65px;
+}
+
+/* Position when hovering over the FOURTH link */
+.nav-links li:nth-child(4):hover ~ .indicator {
+    left: 310px;
+    width: 68px;
+}
+
+/* Position when hovering over the FIFTH link */
+.nav-links li:nth-child(5):hover ~ .indicator {
+    left: 420px;
+    width: 60px;
+}
+
+
+/* --- Dummy Content for Demonstration --- */
+.hero-section {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 40vh;
+    text-align: center;
+    background-color: #e9ecef;
+}
+.hero-section h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+.dummy-content {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    line-height: 1.8;
+}
+.dummy-content h2 {
+    margin-bottom: 20px;
+}
+.dummy-content p {
+    margin-bottom: 15px;
+}
